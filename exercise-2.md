@@ -94,4 +94,3 @@ APGKQQFFASCFYSPWV
 
 Questions:
 1. ショウジョウバエのeyeless遺伝子と最も類似しているヒトの遺伝子は何ですか？
-2. 
