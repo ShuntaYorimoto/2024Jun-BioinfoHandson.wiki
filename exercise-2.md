@@ -1,4 +1,10 @@
-#
+# 練習問題2: BLAST
+
+## Tool
+* [BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi)
+
+## 2-1. 鎌状赤血球症の原因遺伝子βグロビンにおける変異の検出
+下記の2つのアミノ酸配列を、waterを用いて比較してみましょう。
 
 ```
 >unknown
@@ -54,3 +60,5 @@ GAGCCCGTGCTGAAGGGCGTGAAGCTGCACTACACCTGATAATAGGCTGGAGCCTCGGTGGCCTAGCTTCTTGCCCCTTG
 GGCCTCCCCCCAGCCCCTCCTCCCCTTCCTGCACCCGTACCCCCGTGGTCTTTGAATAAAGTCTGAGTGGGCGGCAAAAA
 AAAA
 ```
+
+[Source](https://github.com/NAalytics/Assemblies-of-putative-SARS-CoV2-spike-encoding-mRNA-sequences-for-vaccines-BNT-162b2-and-mRNA-1273): 
