@@ -1,1 +1,1 @@
-[[練習問題1|exercise-1]]: pairwise alignment
+* [[練習問題1|exercise-1]]: pairwise alignment
