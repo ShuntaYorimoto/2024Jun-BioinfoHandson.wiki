@@ -4,14 +4,17 @@
 * [water](https://www.ebi.ac.uk/jdispatcher/psa/emboss_water)
 
 ## 1-1. 鎌状赤血球症の原因遺伝子βグロビンにおける変異の検出
-下記の2つのアミノ酸配列を、waterを用いて比較してみましょう。
+鎌状赤血球症は、βグロビン遺伝子に変異が生じることで鎌状の奇形赤血球が形成され、貧血などの症状が見られる遺伝性疾患です。  
+waterを用いて、正常な配列と変異のある配列を比較してみましょう。  
+
+正常
 ```
 >HBB_normal NP_000509.1 HBB [organism=Homo sapiens] [GeneID=3043]
 MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKVKAHGKKVLG
 AFSDGLAHLDNLKGTFATLSELHCDKLHVDPENFRLLGNVLVCVLAHHFGKEFTPPVQAAYQKVVAGVAN
 ALAHKYH
 ```
-
+変異
 ```
 >HBB_mutated NP_000509.1 HBB [organism=Homo sapiens] [GeneID=3043]
 MVHLTPVEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPKVKAHGKKVLG
@@ -23,7 +26,9 @@ Questions:
 1. どこに変異が起きているでしょうか？
 
 ## 1-2. ミトコンドリアCOI遺伝子の種間比較
-ヒトとチンパンジー、ヒトとマウスで下記のDNA配列を比較してみましょう。
+生物間の類似度を評価するためには、共通の遺伝情報を比較することが有効です。  
+特に、ほぼすべての真核生物に存在するミトコンドリアのCOI遺伝子がよく使われます。  
+以下に示すDNA配列を用いて、ヒトとチンパンジー、ヒトとマウスの比較を行ってみましょう。
 
 ヒト
 ```
@@ -110,6 +115,6 @@ AATAA
 ```
 
 Questions:
-1. ヒト（human）とチンパンジー（chimpanzee）間のCOI遺伝子の類似性は？
-2. ヒト（human）とマウス（mouse）間のCOI遺伝子の類似性は？
-3. Q1, Q2の結果から考えられることは？
+1. ヒト（human）とチンパンジー（chimpanzee）間のCOI遺伝子の類似性は何％ですか？
+2. ヒト（human）とマウス（mouse）間のCOI遺伝子の類似性は何％ですか？
+3. Q1, Q2の結果から考えられることは何ですか？
