@@ -106,7 +106,7 @@ Questions:
 [Source](https://github.com/NAalytics/Assemblies-of-putative-SARS-CoV2-spike-encoding-mRNA-sequences-for-vaccines-BNT-162b2-and-mRNA-1273): mRNAワクチンの配列情報が公開されているページです。正解がわかってしまうので、問題を解いた後に読んでみてください。
 
 ## 2-3. 生物間で保存されている遺伝子
-ショウジョウバエでは目の形成にeyelessという遺伝子が必須です。
+ショウジョウバエでは目の形成にeyelessという遺伝子が必須です。  
 BLASTPを用いて、このショウジョウバエの遺伝子と相同なものがヒトにも存在するか調べてみましょう。  
 Databaseは"Reference proteins (refseq_protein)"を選択してください。  
 Organismは"Homo sapiens (taxid:9606)"を選択してください。
