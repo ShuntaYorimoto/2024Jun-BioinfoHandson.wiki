@@ -23,4 +23,4 @@ Source: https://www.ncbi.nlm.nih.gov/gene/43740570
 
 Questions:
 1. 何種類の組み合わせが提案されましたか？
-2. Pair1の増幅産物の長さ（Product Size）は何bp（ベースペア）ですか？
+2. "Pair1"の増幅産物の長さ（Product Size）は何bp (base pair) ですか？
