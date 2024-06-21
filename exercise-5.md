@@ -5,7 +5,7 @@
 これまで取り組んできた練習問題で扱った塩基配列やアミノ酸配列は、公開データベースからダウンロードしたものです。  
 いくつかのデータベースを触ってみましょう。
 
-## 4-1. National Center for Biotechnology Information (NCBI)
+## 5-1. National Center for Biotechnology Information (NCBI)
 * [NCBI](https://www.ncbi.nlm.nih.gov/)
 
 NCBIは、ゲノム、遺伝子、タンパク質などのデータベースやBLASTなどの分析ツールを提供しています。  
@@ -15,7 +15,7 @@ Questions:
 1. ヒト（Homo sapiens）のALDH2遺伝子を検索してみましょう。この遺伝子の機能は何ですか？
 2. IDからも検索できます。「ABB48431.1」を検索してみましょう。このIDに対応する生物と遺伝子の名前は何ですか？
 
-## 4-2. UniProt
+## 5-2. UniProt
 * [UniProt](https://www.uniprot.org/)
 
 UniProtは、タンパク質の配列および機能に関する包括的なデータベースです。  
