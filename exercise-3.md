@@ -1,12 +1,15 @@
 # 練習問題3: multiple sequence alignment
 
+Multiple sequence alignmentは、複数の塩基配列またはアミノ酸配列同士を比較し、一致する領域や保存された領域を見つける手法です。  
+配列の構造や進化的関係を推定することができます。  
+代表的なツールには、Clustal Omega、MUSCLE、MAFFTなどがありますが、本実習ではMUSCLEを使います。
+
 ## Tool
 * [muscle](https://www.ebi.ac.uk/jdispatcher/msa/muscle)
 
 ## 3-1. アブラムシのBCR遺伝子
 一見似ていない遺伝子でも、配列を比較することで共通して保存されている領域が見つかることがあります。  
-以下は、アブラムシのとある器官で高発現している遺伝子群です。  
-MUSCLEを用いて、複数の配列を一度に比較してみましょう。
+アブラムシのとある器官で高発現している遺伝子群を一度に比較してみましょう。
 
 ```
 >Apis_BCR1 ACYPI32128-PA Glean peptide GLEAN_12128
