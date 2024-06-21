@@ -1,11 +1,15 @@
-# 練習問題1: pairwise alignment
+# 練習問題1: pairwise sequence alignment
+
+Pairwise sequence alignmentは、二つの塩基配列またはアミノ酸配列同士を比較し、最適な一致を見つけ、その類似性を調べる手法です。  
+代表的なアルゴリズムとして、グローバルアライメントを求めるNeedleman-Wunsch法と、ローカルアライメントを求めるSmith-Waterman法があります。  
+本実習では、ローカルアライメントができるwaterというソフトウェアを使ってみましょう。
 
 ## Tool
 * [water](https://www.ebi.ac.uk/jdispatcher/psa/emboss_water)
 
 ## 1-1. 鎌状赤血球症の原因遺伝子βグロビンにおける変異の検出
 鎌状赤血球症は、βグロビン遺伝子に変異が生じることで鎌状の奇形赤血球が形成され、貧血などの症状が見られる遺伝性疾患です。  
-waterを用いて、正常な配列と変異のある配列を比較してみましょう。  
+正常な配列と変異のある配列を比較してみましょう。  
 
 正常
 ```
